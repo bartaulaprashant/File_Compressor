@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>File Compressor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="main-container">
+        <h1>File Compressor</h1> 
+        <div id="fileUpload-wrapper">
+            <div id="errorDisplay"></div>
+            <input type="file" id="fileUpload" accept=".txt">
+            <div id="uploadedFile">
+                <div><img src="#" alt="fileIcon" height="40" id="fileIcon"></div>
+                <div id="fileName-wrapper">
+                    <div id="fileName-percent">
+                        <p id="fileName"></p>
+                        <p id="percent"></p>
+                    </div>
+                    <progress value='0' max="100"></progress>
+                </div>
+            </div>
+            <div id="btns">
+                <button id="uploadBtn">Upload</button>
+                <button id="compressBtn">Compress</button>
+                <button id="decompressBtn">Decompress</button>
+            </div>
+        </div>                                  
+    </div>
+   <script src="script.js"></script>
+</body>
+</html>
